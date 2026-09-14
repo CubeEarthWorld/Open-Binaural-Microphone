@@ -1,0 +1,21 @@
+PACKAGE 'usb_c_receptacle_gct_usb4125-xx-x-0190_6p_topmnt_horizontal'
+CLASS IC
+PINCOUNT 7
+PINORDER MAIN ,
+	CC1__A5,
+	VBUS__A9,
+	GND__A12,
+	CC2__B5,
+	VBUS__B9,
+	GND__B12,
+	SHIELD__S1
+FUNCTION MAIN MAIN ,
+	A5,
+	A9,
+	A12,
+	B5,
+	B9,
+	B12,
+	S1
+PACKAGEPROP VALUE USB
+END

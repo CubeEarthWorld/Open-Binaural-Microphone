@@ -1,0 +1,19 @@
+# KiCad
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl-bak
+*.kicad_pro-bak
+*-backups/
+*-save/
+*-cache.lib
+_autosave-*
+*.tmp
+*.bak
+
+# KiCad lock files
+*.lck
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

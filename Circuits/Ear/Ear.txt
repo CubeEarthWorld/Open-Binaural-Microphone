@@ -1,0 +1,24 @@
+(NETLIST)
+(Source: C:\Users\mosim\OneDrive\Desktop\Making\バイノーラルマイク\Bicarus1\回路\Ear_L\Ear.kicad_sch)
+(Date: 2026-05-03T04:44:37+0900)
+$PACKAGES
+! '__library_em158n_connecter' ! ''+'' ; J4
+! 'conn_01x01_pin_library_bicarus_1_led_connecter' ! 'Conn_01x01_Pin' ; J2,
+	J6
+! 'conn_01x03_pin_connector_jst_jst_ph_b3b-ph-k_1x03_p2_00mm_vertical' ! 'Conn_01x03_Pin' ; J1
+! 'gnd_library_em158n_connecter' ! 'GND' ; J5
+$A_PROPERTIES
+'ROOM' '/' ; J1,
+	J2,
+	J4,
+	J5,
+	J6
+$NETS
+GND; J1.1,
+	J5.1,
+	J6.1
+LED; J1.3,
+	J2.1
+MIC; J1.2
+MIC_EM419N; J4.1
+$END
